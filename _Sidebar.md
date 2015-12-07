@@ -1,4 +1,4 @@
-# Table of Contents:
+## Table of Contents:
 [[Overview|Home]]  
 [[How it works|Home#how-it-works]]  
 [[Why Sift Science|Home#why-siftscience]]  
