@@ -1,4 +1,3 @@
-[Overview](test.fermiac.com)
-Install
-How it works
-Pricing
+[[Overview]]
+[[How it works]]
+[[Pricing]]
