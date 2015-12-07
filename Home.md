@@ -1,16 +1,32 @@
-## Overview
+SiftScience monitors the behavior of your customers on your website for sign of fraud. Fraud is a tremendous burden for eCommerce companies of any size and the only way to avoid it is with smart algorithms that detect fraud before your merchandise leaves your hands. 
 
-Integrate WooCommerce with Sift Science and get a handle on fraud.
-
-SiftScience is tackles fraud by watching your user's behavior for characteristic behaviors of fraudsters.
-
-Most fraud detection packages use arbitrary heuristics to decline or flag orders. But each company is different and fraudsters continue to adapt. With every new piece of your data, Sift Science learns to distinguish good users and bad users to help you stay ahead of fraud tactics.
+Fermiac's _WooCommerce-SiftScience_ plugin connects your WooCommerce site to SiftScience's advanced algorithm to accurately determine whether your orders are fraud.
 
 ## How it Works
 
-Installing this plugin connects your eCommerce site to Sift Science's platform.
+SiftScience tackles fraud by watching your user's behavior for characteristic behaviors of fraudsters. When an order is made, the user is given a **Sift Score** specific to your website and your order history. The higher the score, the higher the likelihood the order is fraudulent. Based on the score WooCommerce automatically accepts the order, rejects the order, or holds it for manual inspection. 
+
+SiftScience watches every important user event you can think of: IP address, shipping address, billing address, payment method, order frequency, cart size, email address, and [many more](https://siftscience.com/resources/references/events-api). It also learns about your company. The more orders you send SiftScience the more it can differentiate good users from bad users.
+
+### Why SiftScience
+Most fraud detection packages use arbitrary heuristics to decline or flag orders. But each company is different and fraudsters continue to adapt. With every new piece of your data, SiftScience learns to distinguish good users and bad users to help you stay ahead of fraud tactics.
+
+### Why Fermiac (Woocommerce-siftscience plugin)
+Fermiac started as a partnership to combat fraud on our own eCommerce sites. The more successful the company, the more we found ourselves to be targets. Our payment processors all claimed to fight fraud but most did little to nothing. We found SiftScience and developed this plugin for our own use and found it to be incredibly effective. They are the first company approached fraud from a smart way and have always been cheap, if not free.   
 
 ## Pricing
+
+* **Woocommerce-SiftScience plugin** : Free
+* **SiftScience** : Free ([Lite](https://siftscience.com/pricing)), $0.06 per order ([Premium](https://siftscience.com/pricing))
+
+Because we want everyone to share in the joys of proper fraud protection, we are giving our plugin out of free.
+
+SiftScience is free for their light version (which is enough for many small eCommerce store), the premium version is recommended. Here's how to think about it. 
+
+In the worst case scenario:
+* Fraud is normally around 1% of orders (though 15%, or even 50%, is not unheard of).
+* So out of 100 orders, 1 (or more) will be fraud. SiftScience costs at $6 to find that fraudster. 
+* $6 is than any damage a frauder is likely to do. 
 
 ## Installation
 
