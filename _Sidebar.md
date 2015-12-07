@@ -1,4 +1,2 @@
 [[Home]]  
- [[Overview]]  
- [[How it works]]  
- [[Pricing]]
+[SiftScience Homepage](http://siftscience.com)
