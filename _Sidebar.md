@@ -1,5 +1,4 @@
-[[Overview]]
-
-[[How it works]]
-
-[[Pricing]]
+[[Home]]
+ [[Overview]]  
+ [[How it works]]  
+ [[Pricing]]
