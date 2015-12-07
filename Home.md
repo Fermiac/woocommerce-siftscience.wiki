@@ -14,7 +14,7 @@ Most fraud detection packages use arbitrary heuristics to decline or flag orders
 ### Why Fermiac (Woocommerce-siftscience plugin)
 Fermiac started as a partnership to combat fraud on our own eCommerce sites. The more successful the company, the more we found ourselves to be targets. Our payment processors all claimed to fight fraud but most did little to nothing. We found Sift Science and developed this plugin for our own use and found it to be incredibly effective. They are the first company approached fraud from a smart way and have always been cheap, if not free.   
 
-Fraudsters hate Sift Science
+**- Fraudsters hate Sift Science -**
 
 ## Pricing
 
