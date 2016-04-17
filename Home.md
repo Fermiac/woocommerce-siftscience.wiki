@@ -27,7 +27,7 @@ Sift Science watches every important user event you can think of: IP address, sh
 Most fraud detection packages use arbitrary heuristics to decline or flag orders. But each company is different and fraudsters continue to adapt. With every new piece of your data, Sift Science learns to distinguish good users and bad users to help you stay ahead of fraud tactics.
 
 ### Why Fermiac (Woocommerce-siftscience plugin)
-Fermiac started as a partnership to combat fraud on our own eCommerce sites. The more successful the company, the more we found ourselves to be targets. Our payment processors all claimed to fight fraud but most did little to nothing. We found Sift Science and developed this plugin for our own use and found it to be incredibly effective. They are the first company approached fraud from a smart way and have always been cheap, if not free.   
+Fermiac started as a partnership to combat fraud on our own eCommerce sites. The more successful the company, the more we found ourselves to be targets. Our payment processors all claimed to fight fraud but most did little to nothing. We found Sift Science and developed this plugin for our own use and found it to be incredibly effective. They are the first company to approach fraud using the latest data technology and have always been cheap, if not free.   
 
 **- Fraudsters hate Sift Science -**
 
@@ -43,7 +43,7 @@ Sift Science is free for their light version (which is enough for many small eCo
 In the worst case scenario:
 * Fraud is normally around 1% of orders (though 15%, or even 50%, is not unheard of).
 * So out of 100 orders, 1 (or more) will be fraud. Sift Science costs at $6 to find that fraudster. 
-* $6 is than any damage a frauder is likely to do. 
+* $6 is less than any damage a fraudster is likely to do. 
 
 ## Installation
 
