@@ -7,7 +7,6 @@ Fermiac's _WooCommerce-SiftScience_ plugin connects your WooCommerce site to Sif
 
 [SiftScience: How it works](https://www.youtube.com/watch?v=db0Ysjk4ZI0)
 
-
 ## Features:
 
 * Get accurate realtime fraud risk score that can be used to automatically hold or reject orders
@@ -15,6 +14,8 @@ Fermiac's _WooCommerce-SiftScience_ plugin connects your WooCommerce site to Sif
 * Manually label users as good or bad so to train your siftscience to detect your specific fraud patterns.
 * Set rules on how orders are managed by setting rules for holding, rejecting, and accepting orders based on a customer's Sift Score.
 * Integrates with any gateway you currently use.
+
+[[https://github.com/Fermiac/woocommerce-siftscience-wiki/blob/master/OrderPage_1.jpg|alt=orderpage]]
 
 ## How it Works
 
