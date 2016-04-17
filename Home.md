@@ -1,6 +1,14 @@
-Sift Science monitors the behavior of your customers on your website for sign of fraud. Fraud is a tremendous burden for eCommerce companies of any size and the only way to avoid it is with smart algorithms that detect fraud before your merchandise leaves your hands. 
+Sift Science monitors the behavior of your customers on your website for sign of fraud. Fraud is a constant burden for eCommerce companies of any size and the only way to avoid it is with smart algorithms that detect fraud before your product leaves your hands. 
 
 Fermiac's _WooCommerce-SiftScience_ plugin connects your WooCommerce site to Sift Science's advanced algorithm to accurately determine whether your orders are fraud.
+
+## Features:
+
+* Get realtime fraud risk score that can be used to automatically hold or reject orders
+* See scores directly on your orders dashboard which allows you allows you to inspect an order with the press of a button. 
+* Manually label users as good or bad so to train your siftscience to detect your specific fraud patterns.
+* Set rules on how orders are managed by setting rules for holding, rejecting, and accepting orders based on a customer's Sift Score.
+* Integrates with any gateway you currently use.
 
 ## How it Works
 
