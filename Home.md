@@ -3,7 +3,9 @@ Sift Science monitors the behavior of your customers on your website for sign of
 Fermiac's _WooCommerce-SiftScience_ plugin connects your WooCommerce site to Sift Science's advanced algorithm to accurately determine whether your orders are fraud.
 
 
-![](http://img.youtube.com/vi/db0Ysjk4ZI0/0.jpg)]
+![](http://img.youtube.com/vi/db0Ysjk4ZI0/0.jpg)
+
+[SiftScience: How it works](https://www.youtube.com/watch?v=db0Ysjk4ZI0)
 
 
 ## Features:
