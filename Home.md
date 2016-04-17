@@ -40,4 +40,26 @@ In the worst case scenario:
 
 ## Installation
 
+**Install plugin:**
+
+1. In your website's admin page, select Plugin->Add New, search for Woocommerce-SiftScience, and click 'install now'.
+2. In your admin page, go to Plugin->Installed Plugins, and press 'Activate' next to your new plugin.
+
+**Connect Woocommerce to SiftScience**
+
+3. Log into your SiftScience account (or set up a new account) on Siftscience.com, go to Developer options and select "sandbox" mode.
+4. Copy the API and Java snippet keys.
+5. Copy the two Sandbox keys to your site by going to WooCommerce->Settings->(tab)Siftscience and press save.
+6. Repeat the last three steps for 'production mode.
+
+**Send SiftScience past order information**
+
+**Set up rules for fraud detection**
+
+
+
+
+
+
+
 ## Download
