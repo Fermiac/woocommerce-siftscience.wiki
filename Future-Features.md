@@ -1,0 +1,3 @@
+- Mass backfill option on the orders list page
+- Better integration with other payment gateways like stripe
+- Async: https://github.com/techcrunch/wp-async-task
