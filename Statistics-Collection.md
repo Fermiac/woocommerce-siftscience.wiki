@@ -18,7 +18,7 @@ If you enable statistics collection, the plugin will periodically send us aggreg
 - Measure the performance of different plugin features
 - Measure the performance of the SiftScience APIs and warn against occurring errors
 
-# Error Stack Traces
+# Error stack traces
 
 For sites with statistics collection enabled, error messages from the code exceptions and the Sift Science API are sent to us. This is especially beneficial because it can notify us of software bugs, where in the code they are happening, and can help us update and fix the plugin before anyone notices or files a report.
 
