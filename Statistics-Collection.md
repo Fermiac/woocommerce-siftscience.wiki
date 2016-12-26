@@ -31,4 +31,4 @@ The information collected typically consists of:
 
 Metrics are collected using the `WC_SiftScience_Instrumentation` class. It's a simple wrapper that counts and times calls to public functions and logs any exceptions thrown before passing them on normally.
 
-Additionally, under the Sift Science tab in WooCommerce settings, there is a `stats` and `debug` section. There you can see the counter values being stored and periodically sent and the log messages respectively.
+Additionally, under the Sift Science tab in WooCommerce settings, there are `stats` and `debug` sections. There you can see the counter values being stored and periodically sent and the log messages respectively.
