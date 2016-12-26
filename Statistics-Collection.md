@@ -26,3 +26,9 @@ The information collected typically consists of:
 - The text of the error message encountered
 - The line(s) of code at which the error occurred
 - The specific PHP or Sift Science error code that was generated
+
+# Exactly what metrics are collected?
+
+Metrics are collected using the `WC_SiftScience_Instrumentation` class. It's a simple wrapper that counts and times calls to public functions and logs any exceptions thrown before passing them on normally.
+
+Additionally, under the Sift Science tab in WooCommerce settings, there is a `stats` and `debug` section. There you can see the counter values being stored and periodically sent and the log messages respectively.
