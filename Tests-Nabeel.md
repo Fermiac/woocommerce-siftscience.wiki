@@ -51,3 +51,24 @@ These are instructions for testing the plugin.
 - Refresh the page a few times and observe the stats changing
 
 ![Stats Settings](https://raw.githubusercontent.com/wiki/Fermiac/woocommerce-siftscience/tests-nabeel/005-stats-settings.png)
+
+## Logs Settings Page
+
+- Test the SSL Check Feature
+- Add the following three statements to the end of `WC_SiftScience_Plugin::run()`
+
+```php
+$logger->log_info( 'info message' );
+$logger->log_warning( 'warning message' );
+$logger->log_error( 'error message' );
+$logger->log_exception( new Exception('Exception message') );
+```
+
+- Reload the page and note that only an error and exception message are shown
+- In a separate tab got to Reporting settings and switch to "Errors & Warnings"
+- Reload the debug page and notice that at the end there are warning, error and exception messages
+- Change Reporting settings to "Errors, Warnings and Info"
+- Notice in the debug page that there are now info messages
+- Test the "Clear Logs" button at the bottom of the page
+
+![Debug Settings](https://raw.githubusercontent.com/wiki/Fermiac/woocommerce-siftscience/tests-nabeel/006-debug-settings.png)
