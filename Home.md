@@ -1,9 +1,19 @@
 # Sift Fraud Detection for WooCommerce
 
-Sift Science monitors the behavior of your customers on your website for sign of fraud.
+Sift monitors the behavior of visitors on your website for sign of fraud.
 Fraud is a constant burden for eCommerce companies of any size and the only way to avoid it is with smart algorithms that detect fraud before your product leaves your hands.
 
 Fermiac's _WooCommerce-SiftScience_ plugin connects your WooCommerce site to Sift Science's advanced algorithm to accurately determine whether your orders are fraud.
+
+# About Sift
+
+Sift tackles fraud by watching your user's behavior for characteristic behaviors of fraudsters.
+Installing this plugin connects your eCommerce site to Sift's platform.  
+
+Most fraud detection packages use arbitrary heuristics to decline or flag orders.
+But each company is different and fraudsters continue to adapt.
+With every new piece of your data,
+Sift learns to distinguish good users and bad users to help you stay ahead of fraud tactics.
 
 ![Sift Video](http://img.youtube.com/vi/db0Ysjk4ZI0/0.jpg)
 
