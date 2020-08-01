@@ -32,3 +32,13 @@ These are instructions for testing the plugin.
 - Click "refresh" back in the first tab
 
 ![Backfill Control](https://raw.githubusercontent.com/wiki/Fermiac/woocommerce-siftscience/tests-nabeel/003-backfill.png)
+
+## Reporting Settings Page
+
+- Check that an anonymous id is set
+- Check that the two links take you to the right wiki page
+- Delete the anonymous id from the database
+- Refresh the page and make sure a new anonymous id is created
+- Make sure that changing the checkbox and dropdown values saves correctly
+
+![Reporting Settings](https://raw.githubusercontent.com/wiki/Fermiac/woocommerce-siftscience/tests-nabeel/003-backfill.png)
