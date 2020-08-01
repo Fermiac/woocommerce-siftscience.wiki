@@ -41,4 +41,13 @@ These are instructions for testing the plugin.
 - Refresh the page and make sure a new anonymous id is created
 - Make sure that changing the checkbox and dropdown values saves correctly
 
-![Reporting Settings](https://raw.githubusercontent.com/wiki/Fermiac/woocommerce-siftscience/tests-nabeel/003-backfill.png)
+![Reporting Settings](https://raw.githubusercontent.com/wiki/Fermiac/woocommerce-siftscience/tests-nabeel/004-reporting.png)
+
+## Stats Settings Page
+
+- Check that stats are being collected
+- Click clear stats
+- Check that stats are cleared
+- Refresh the page a few times and observe the stats changing
+
+![Stats Settings](https://raw.githubusercontent.com/wiki/Fermiac/woocommerce-siftscience/tests-nabeel/005-stats-settings.png)
