@@ -72,3 +72,47 @@ $logger->log_exception( new Exception('Exception message') );
 - Test the "Clear Logs" button at the bottom of the page
 
 ![Debug Settings](https://raw.githubusercontent.com/wiki/Fermiac/woocommerce-siftscience/tests-nabeel/006-debug-settings.png)
+
+## Auto Send Testing
+
+- Set minimum value to $50 and *disable* auto send
+- Use different privacy mode windows to create orders (with different session ids)
+- Create an order worth $100 and make sure it does NOT send
+- Keep minimum order value at $50 and *enable* auto send
+- Create an order worth less than $50
+- Create an order worth more than $50
+- Check that the small order was sent automatically and the large order was not
+- Go to Sift.com account and check that all expected data was received
+
+## Add/Remove Items from Cart Events
+
+- Add and remove different items from the cart
+- Check in Sift dev dashboard to see that all data is received
+
+## Update Order Status
+
+- Log into WooCommerce orders page
+- Open an order and change the status a few times
+- Check in Sift dev dashboard that data was received
+
+## Create & Update User Accounts
+
+- Create account
+- Update an account
+- Create a second account
+- Check Sift dev dashboard that data was received
+
+## User Login Events
+
+- Log in with a wrong password
+- Log in with the correct password
+- Log out
+- Check that all the events were received in Sift dashboard
+
+## Order List Page
+
+- Try marking an order as good
+- Try marking an order as bad
+- Try un-marking an order's good/back label
+- Send an unsent order to Sift
+- Check that all events are received by Sift
