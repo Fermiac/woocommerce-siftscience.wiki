@@ -116,3 +116,14 @@ $logger->log_exception( new Exception('Exception message') );
 - Try un-marking an order's good/back label
 - Send an unsent order to Sift
 - Check that all events are received by Sift
+
+## Score Colors
+
+- Open the orders page and the settings page in two tabs
+- Make note of the score of one of the orders
+- Change the good/bad values so that they are both less than the score
+- Refresh the orders page and now the color should be red
+- Change the good/bad values so that the score is between the two
+- Refresh and the score color should be yellow
+- change the good/bad values so that they are greater than the score
+- Refresh and the color should now be green
